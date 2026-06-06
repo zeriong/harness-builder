@@ -1,0 +1,30 @@
+{
+  "name": "harness-builder",
+  "owner": {
+    "name": "zeriong"
+  },
+  "metadata": {
+    "description": "Build a project-tailored Claude Code harness from fact-based layer/concern analysis",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "harness-builder",
+      "source": "./plugins/harness-builder",
+      "description": "Meta-skill that analyzes a project's actual layering / separation-of-concerns and emits project-rules + review-gate.sh + UserPromptSubmit hook + harness-engineering skill from scratch.",
+      "version": "1.0.0",
+      "author": {
+        "name": "zeriong"
+      },
+      "keywords": [
+        "harness",
+        "scaffolding",
+        "convention",
+        "review-gate",
+        "project-rules",
+        "fact-check"
+      ],
+      "category": "development"
+    }
+  ]
+}
